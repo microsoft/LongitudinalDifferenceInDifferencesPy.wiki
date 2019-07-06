@@ -6,3 +6,5 @@ Welcome to the LongitudinalDifferenceInDifferencesPy wiki!
 # Make sure the pip package manager works by running <code>python -m pip</code>.
 # Install the tool from the pip package manager:
  python -m pip install LongitudinalDifferenceInDifferencesPy
+
+Go back to the [https://github.com/microsoft/LongitudinalDifferenceInDifferencesPy (README file)] to run the Demo. After this, come back to the documentation about the Statistical Estimates, interpreting the Visualization, and Running a New Analysis.
