@@ -1,3 +1,5 @@
+<img src="https://github.com/microsoft/LongitudinalDifferenceInDifferencesPy/wiki/Statistical-Estimates" />
+
 === Statistical Estimates ===
 In this section, we will explain three useful outputs of using this tool. While the visualizations are interesting, they do not numerically show how much your product is improving your KPIs.
 
