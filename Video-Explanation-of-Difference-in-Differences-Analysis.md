@@ -1,1 +1,1 @@
-<a href=""><img src="" /></a>
+<a href="https://www.youtube.com/watch?v=J7q2H8aB8bQ"><img src="https://github.com/microsoft/LongitudinalDifferenceInDifferencesPy/blob/master/Images/youtubeScreenshot.PNG" /></a>
