@@ -16,6 +16,4 @@ Please look at the image of the command line below, as I describe the output lin
 ## 'test statistic' provides the test statistic for running a 2-sided 2-sample T-test. 
 ## 'p-value' provides the probability of generating our test statistic or a more extreme test statistic assuming our null hypothesis and model is true. This will be a value between 0 and 1.
 ## 'estimate' estimates the size of the effect of the mean difference (across identifiers/users) between the '''summed''' daily KPI for developer before and after treatment. This value is in the units of the provided KPI.
-[[File:AutoUpload Chbuja@microsoft.com 20190613T200724178Z.png|none|thumb|661x661px|
-Statistical Estimate Output
-]]
+
