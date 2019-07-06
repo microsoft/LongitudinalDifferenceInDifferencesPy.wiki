@@ -1,0 +1,4 @@
+== More Information ==
+* Difference in Differences (DID) Analysis: https://www.mailman.columbia.edu/research/population-health-methods/difference-difference-estimation
+* T-tests: https://blog.minitab.com/blog/adventures-in-statistics-2/understanding-t-tests-t-values-and-t-distributions
+* Our tool currently only supports daily metrics, but the didDesigner is written in an extensible way such that other timeSeriesDataManagers can be created with hourly or yearly metrics with your own way of reading in KPIs and timestamps. Feel free to contribute with your own dataManagers, if you'd like.
